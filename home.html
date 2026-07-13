@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaLink</title>
+
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/global.css">
+</head>
+
+<body>
+
+<header class="top-bar">
+
+<div class="logo">
+NovaLink
+</div>
+
+<div class="top-icons">
+
+<button title="Search">🔍</button>
+
+<button title="Messages"
+onclick="location.href='messages.html'">
+💬
+</button>
+
+<button title="Notifications"
+onclick="location.href='notifications.html'">
+🔔
+</button>
+
+</div>
+
+</header>
+
+<main>
+<section class="stories">
+
+<div class="story">
+<img src="images/default-profile.png" alt="Your Story">
+<p>Your Story</p>
+</div>
+
+<div class="story">
+<img src="images/default-profile.png" alt="John">
+<p>John</p>
+</div>
+
+<div class="story">
+<img src="images/default-profile.png" alt="Jane">
+<p>Jane</p>
+</div>
+
+<div class="story">
+<img src="images/default-profile.png" alt="Alex">
+<p>Alex</p>
+</div>
+
+</section>
+<section class="create-post">
+
+<textarea
+id="postText"
+placeholder="What's happening today?">
+</textarea>
+
+<input
+type="file"
+id="imageInput"
+accept="image/*">
+
+<button id="postBtn">
+Post
+</button>
+
+</section>
+
+<section id="feed">
+
+<div class="post">
+
+<div class="logo">
+    <img src="images/logo.png" alt="NovaLink Logo">
+</div>
+
+<p>
+Welcome to NovaLink.
+Start sharing your thoughts with the world.
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<nav class="bottom-nav">
+
+<a href="home.html">
+🏠
+<br>
+Home
+</a>
+
+<a href="search.html">
+🔍
+<br>
+Search
+</a>
+
+<a href="messages.html">
+💬
+<br>
+Messages
+</a>
+
+<a href="notifications.html">
+🔔
+<br>
+Alerts
+</a>
+
+<a href="profile.html">
+👤
+<br>
+Profile
+</a>
+
+</nav>
+
+<script src="js/home.js"></script>
+
+</body>
+
+</html>

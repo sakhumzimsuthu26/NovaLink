@@ -1,0 +1,94 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f0f2f5;
+display:flex;
+flex-direction:column;
+height:100vh;
+}
+
+header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:#1877f2;
+color:white;
+padding:15px;
+}
+
+header button{
+background:none;
+border:none;
+color:white;
+font-size:22px;
+cursor:pointer;
+}
+
+.user-info{
+flex:1;
+margin-left:15px;
+}
+
+.user-info h3{
+font-size:18px;
+}
+
+.user-info p{
+font-size:13px;
+}
+
+.actions button{
+margin-left:10px;
+}
+
+#chatArea{
+flex:1;
+padding:15px;
+overflow-y:auto;
+}
+
+.message{
+max-width:75%;
+padding:12px;
+margin-bottom:10px;
+border-radius:15px;
+word-wrap:break-word;
+}
+
+.received{
+background:white;
+}
+
+.sent{
+background:#1877f2;
+color:white;
+margin-left:auto;
+}
+
+.chat-input{
+display:flex;
+padding:10px;
+background:white;
+border-top:1px solid #ddd;
+}
+
+.chat-input input{
+flex:1;
+padding:12px;
+border:1px solid #ccc;
+border-radius:25px;
+outline:none;
+margin:0 10px;
+}
+
+.chat-input button{
+background:none;
+border:none;
+font-size:22px;
+cursor:pointer;
+}

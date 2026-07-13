@@ -1,0 +1,30 @@
+header{
+    background:var(--primary);
+    color:white;
+    padding:18px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+.notifications{
+    padding:15px;
+}
+
+.notification{
+    background:var(--surface);
+    border-radius:var(--radius);
+    padding:18px;
+    margin-bottom:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    border-left:5px solid var(--primary);
+    transition:.3s;
+}
+
+.notification:hover{
+    transform:translateY(-2px);
+}
+
+.notification strong{
+    color:var(--primary);
+}
